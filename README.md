@@ -30,13 +30,17 @@ Add this repo as an input and include the package in your system packages.
 
 ## Update package version
 
-1. Change `version` in `package.nix`.
+1. Change `version` in `package.nix`
 2. Update `src.hash`:
    ```bash
    nix-prefetch-git https://github.com/zed-industries/claude-agent-acp --rev vX.Y.Z
    ```
-3. Update `npmDepsHash` (build once, copy hash from Nix error output).
+3. Update `npmDepsHash` (build once, copy hash from Nix error output)
 4. Verify:
    ```bash
-   nix build .#claude-agent-acp
+   nix build
+   ```
+5. Update flake
+   ```bash
+   nix flake update
    ```

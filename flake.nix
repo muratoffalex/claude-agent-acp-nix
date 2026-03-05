@@ -34,7 +34,7 @@
         devShells.default = pkgs.mkShell {
           packages = with pkgs; [
             nixfmt
-            nix-prefetch-git # nix-prefetch-git https://github.com/zed-industries/claude-agent-acp --rev vX.Y.Z
+            nix-prefetch-git
           ];
         };
       }
